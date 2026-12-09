@@ -1,0 +1,6 @@
+{
+  "plugin.rimuhosting-dns.name": "RimuHosting",
+  "plugin.rimuhosting-dns.description": "通过 RimuHosting 完成 ACME DNS-01 验证。",
+  "plugin.rimuhosting-dns.access.apiKey": "API 密钥",
+  "plugin.rimuhosting-dns.config.httpTimeout": "HTTP 超时"
+}

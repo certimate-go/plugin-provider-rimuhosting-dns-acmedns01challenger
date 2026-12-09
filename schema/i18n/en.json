@@ -1,0 +1,6 @@
+{
+  "plugin.rimuhosting-dns.name": "RimuHosting",
+  "plugin.rimuhosting-dns.description": "ACME DNS-01 via RimuHosting.",
+  "plugin.rimuhosting-dns.access.apiKey": "User API key",
+  "plugin.rimuhosting-dns.config.httpTimeout": "API request timeout in seconds"
+}
